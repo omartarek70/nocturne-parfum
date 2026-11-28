@@ -1,0 +1,19 @@
+:root {
+  --bg: #0d0a0b;
+  --bg-2: #151011;
+  --fg: #f4ece6;
+  --fg-soft: #e2d6cf;
+  --muted: #9a8b85;
+  --line: rgba(244, 236, 230, 0.12);
+  --line-strong: rgba(244, 236, 230, 0.3);
+  --accent: #8c2f3d;
+  --accent-strong: #a63a4a;
+  --accent-fg: #fbf3ee;
+  --card-bg: rgba(255, 255, 255, 0.02);
+  --display-weight: 400;
+  --btn-radius: 0;
+  --card-radius: 0;
+  --img-radius: 0;
+  --hero-fg: #fbf3ee;
+  --hero-scrim: linear-gradient(180deg, rgba(13,10,11,.25) 0%, rgba(13,10,11,.55) 50%, rgba(13,10,11,.94) 100%);
+}
