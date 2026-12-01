@@ -35,7 +35,7 @@ const site = {
   },
   pages: {
     home: [
-      { type: 'hero', variant: 'full', eyebrow: 'Extrait de parfum · Cairo', title: 'Scent that stays after the room empties.', sub: 'Four fragrances at 30% concentration. Made in batches of four hundred bottles, by hand, in a workshop in Zamalek.', image: '/images/nocturne-hero.jpg', imageAlt: 'Perfume bottle with smoke', actions: [ { label: 'Discover the four', href: '/services' }, { label: 'Visit the atelier', href: '/contact', style: 'ghost' } ], meta: ['30% extrait', 'Four scents', 'Cairo'] },
+      { type: 'hero', scene: 'bottle', variant: 'full', eyebrow: 'Extrait de parfum · Cairo', title: 'Scent that stays after the room empties.', sub: 'Four fragrances at 30% concentration. Made in batches of four hundred bottles, by hand, in a workshop in Zamalek.', image: '/images/nocturne-hero.jpg', imageAlt: 'Perfume bottle with smoke', actions: [ { label: 'Discover the four', href: '/services' }, { label: 'Visit the atelier', href: '/contact', style: 'ghost' } ], meta: ['30% extrait', 'Four scents', 'Cairo'] },
       { type: 'stats', items: [ { value: '30%', label: 'Concentration' }, { value: '4', label: 'Fragrances' }, { value: '400', label: 'Bottles a batch' }, { value: '12h', label: 'On skin' } ] },
       { type: 'cards', eyebrow: 'The four', title: 'Four scents, one house style.', text: 'Each is built around a single material, overdosed, with nothing added to round off its edges.', action: { label: 'All fragrances', href: '/services' }, cols: 4, items: [
         { num: '01', title: 'Vesper', text: 'Oud, saffron and a cold iris. The darkest of the four.', href: '/services/vesper' },
